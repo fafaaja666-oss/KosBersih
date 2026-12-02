@@ -1,0 +1,6 @@
+import { DemoBanner } from "@/components/shared/demo-banner";
+import AdminShell from "./admin-shell";
+export const dynamic = "force-dynamic";
+export default function AdminLayout({ children }: { children: React.ReactNode }) {
+  return <><DemoBanner /><AdminShell>{children}</AdminShell></>;
+}
